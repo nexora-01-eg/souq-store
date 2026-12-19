@@ -27,6 +27,8 @@ function standardizeBackdropFilter(): Plugin {
 }
 
 export default defineConfig({
+  // GitHub Pages project site: https://nexora-01-eg.github.io/souq-store/
+  base: '/souq-store/',
   plugins: [react(), tailwindcss(), standardizeBackdropFilter()],
   server: {
     port: 5173,
