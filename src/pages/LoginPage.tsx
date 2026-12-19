@@ -124,23 +124,32 @@ export default function LoginPage() {
         </form>
 
         <div className="glass mt-5 rounded-2xl p-4">
-          <div className="mb-2 text-xs font-bold text-slate-500">حسابات جاهزة للتجربة:</div>
+          <div className="mb-1 text-xs font-bold text-slate-600">حسابات تجريبية — البيانات مكتوبة تحت، والضغط عليها يملّي الخانات</div>
+          <p className="mb-3 text-[11px] leading-5 text-slate-500">
+            حساب المدير بيفتح لوحة الإدارة (المنتجات والمخزون والطلبات). الدفع تجريبي ولا يُخصم أي مبلغ حقيقي.
+          </p>
           <div className="flex flex-col gap-2">
             {DEMO_ACCOUNTS.map((acc) => (
               <button
                 key={acc.email}
                 type="button"
-                className="btn btn-ghost justify-between text-xs"
+                className="btn btn-ghost flex-col items-start gap-1 text-xs"
                 onClick={() => {
                   setEmail(acc.email)
                   setPassword(acc.password)
                 }}
               >
-                <span>{acc.label}</span>
-                <code dir="ltr">{acc.email}</code>
+                <span className="font-bold text-slate-700">{acc.label}</span>
+                <span className="flex flex-wrap items-center gap-x-3 gap-y-1" dir="ltr">
+                  <code className="rounded bg-slate-900/5 px-1.5 py-0.5">{acc.email}</code>
+                  <code className="rounded bg-slate-900/5 px-1.5 py-0.5">{acc.password}</code>
+                </span>
               </button>
             ))}
           </div>
+          <p className="mt-3 text-[11px] leading-5 text-slate-500" dir="ltr">
+            admin@demo.local / admin1234 · customer@demo.local / customer1234
+          </p>
         </div>
 
         <p className="mt-5 text-center text-sm text-slate-500">
