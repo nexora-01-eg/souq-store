@@ -305,15 +305,11 @@ export function showToast(message: string): void {
 function AnnouncementBar() {
   const line = (
     <>
-      <span className="px-8">شحن مجاني على كل الطلبات</span>
+      <span className="px-8">نسخة تجريبية لمتجر أطلس · المنتجات والأسعار والسياسات وبيانات التواصل أمثلة للتوضيح فقط</span>
       <span aria-hidden className="opacity-50">✦</span>
-      <span className="px-8">إرجاع خلال 14 يوم</span>
+      <span className="px-8">لا تُرسل طلبات ولا تُخصم مدفوعات حقيقية</span>
       <span aria-hidden className="opacity-50">✦</span>
-      <span className="px-8">الدفع تجريبي ولا يُخصم أي مبلغ حقيقي</span>
-      <span aria-hidden className="opacity-50">✦</span>
-      <span className="px-8">
-        الخط الموحد <bdi dir="ltr">{BRAND.hotline}</bdi>
-      </span>
+      <span className="px-8">كل التفاعلات محاكاة داخل المتصفح</span>
       <span aria-hidden className="opacity-50">✦</span>
     </>
   )
